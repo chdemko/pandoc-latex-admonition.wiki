@@ -6,12 +6,13 @@ In the metadata block, specific set of classes can be defined to decorate HTML `
 The metadata block add information using the `pandoc-latex-admonition` entry by a list of definitions:
 
 ~~~
+# order of definition is important
 latex-admonition:
-# order is important
   - color: FireBrick
     classes: [admonition, danger]
-  - color: Gray
-    classes: [admonition]
+    position: right
+    linewidth: 4
+  - classes: [admonition]
 ~~~
 
 The metadata block above is used to add a `red` admonition to `div`s which have `admonition` and `danger` classes and a `gray` admonition to `div`s that have only a `admonition` class.
