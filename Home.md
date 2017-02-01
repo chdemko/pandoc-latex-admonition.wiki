@@ -15,7 +15,7 @@ latex-admonition:
   - classes: [admonition]
 ~~~
 
-The metadata block above is used to add a `red` admonition to `div`s which have `admonition` and `danger` classes and a `gray` admonition to `div`s that have only a `admonition` class.
+The metadata block above is used to add a `red` admonition to `div`s which have `admonition` and `danger` classes and a `black` admonition to `div`s that have only a `admonition` class.
 
 Each entry of `pandoc-latex-admonition` is a YAML dictionary containing:
 
