@@ -7,6 +7,7 @@ The metadata block add information using the `pandoc-latex-admonition` entry by 
 
 ~~~
 latex-admonition:
+# order is important
   - color: FireBrick
     classes: [admonition, danger]
   - color: Gray
