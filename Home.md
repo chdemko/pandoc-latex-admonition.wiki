@@ -1,0 +1,35 @@
+Explanation
+-----------
+
+In the metadata block, specific set of classes can be defined to decorate HTML `div` tag by admonition generated from the `mdframed` LaTeX package
+
+The metadata block add information using the `pandoc-latex-admonition` entry by a list of definitions:
+
+~~~
+latex-admonition:
+  - color: FireBrick
+    classes: [admonition, danger]
+  - color: Gray
+    classes: [admonition]
+~~~
+
+The metadata block above is used to add a `red` admonition to `div`s which have `admonition` and `danger` classes and a `gray` admonition to `div`s that have only a `admonition` class.
+
+Each entry of `pandoc-latex-admonition` is a YAML dictionary containing:
+
+* `classes`: the set of classes of the `div`s to which the transformation will be applied. This parameter is mandatory.
+* `color`: property taken from the [X11 color collection](https://www.w3.org/TR/2002/WD-css3-color-20020219/#x11-color). This parameter is mandatory
+* `position`: the position of the admonition (`left` by default or `right`)
+
+
+The following LaTeX packages are required:
+
+* `mdframed`
+
+Example
+-------
+
+Demonstration: Using [pandoc-latex-admonition-sample.txt] as input gives output file in [pdf].
+
+[pandoc-latex-admonition-sample.txt]: https://raw.githubusercontent.com/wiki/chdemko/pandoc-latex-admonition/images/pandoc-latex-admonition-sample.txt
+[pdf]: https://raw.githubusercontent.com/wiki/chdemko/pandoc-latex-admonition/images/pandoc-latex-admonition-sample.pdf
