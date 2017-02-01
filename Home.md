@@ -22,8 +22,8 @@ Each entry of `pandoc-latex-admonition` is a YAML dictionary containing:
 * `color`: property taken from the [X11 color collection](https://www.w3.org/TR/2002/WD-css3-color-20020219/#x11-color).
 * `position`: the position of the admonition (`left` by default or `right`)
 * `liwewidth` The line width (2 by default)
-* `margin` the margin from the text (-4 by default. See <http://ctan.mirrors.hoobly.com/macros/latex/contrib/mdframed/mdframed.pdf>)
-* `innermargin` the innermargin from the text (5 by default. See <http://ctan.mirrors.hoobly.com/macros/latex/contrib/mdframed/mdframed.pdf>)
+* `margin` the margin from the text (-4 by default. See <https://www.ctan.org/pkg/mdframed>)
+* `innermargin` the innermargin from the text (5 by default. See <https://www.ctan.org/pkg/mdframed>)
 
 
 
