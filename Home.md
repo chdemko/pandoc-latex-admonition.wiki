@@ -19,8 +19,12 @@ The metadata block above is used to add a `red` admonition to `div`s which have 
 Each entry of `pandoc-latex-admonition` is a YAML dictionary containing:
 
 * `classes`: the set of classes of the `div`s to which the transformation will be applied. This parameter is mandatory.
-* `color`: property taken from the [X11 color collection](https://www.w3.org/TR/2002/WD-css3-color-20020219/#x11-color). This parameter is mandatory
+* `color`: property taken from the [X11 color collection](https://www.w3.org/TR/2002/WD-css3-color-20020219/#x11-color).
 * `position`: the position of the admonition (`left` by default or `right`)
+* `liwewidth` The line width (2 by default)
+* `margin` the margin from the text (-4 by default. See <http://ctan.mirrors.hoobly.com/macros/latex/contrib/mdframed/mdframed.pdf>)
+* `innermargin` the innermargin from the text (5 by default. See <http://ctan.mirrors.hoobly.com/macros/latex/contrib/mdframed/mdframed.pdf>)
+
 
 
 The following LaTeX packages are required:
