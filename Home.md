@@ -19,16 +19,16 @@ The metadata block above is used to add a `red` admonition to `div`s or `codeblo
 Each entry of `pandoc-latex-admonition` is a YAML dictionary containing:
 
 * `classes`: the set of classes of the `div`s to which the transformation will be applied. This parameter is mandatory.
-* `color`: property taken from the [X11 color collection](https://www.w3.org/TR/css3-color/#svg-color).
+* `color`: the color name taken from the [X11 color collection](https://www.w3.org/TR/css3-color/#svg-color).
 * `position`: the position of the admonition (`left` by default or `right`)
-* `liwewidth` The line width (2 by default)
+* `liwewidth` the line width (2 by default)
 * `margin` the margin from the text (-4 by default. See <https://www.ctan.org/pkg/mdframed>)
 * `innermargin` the innermargin from the text (5 by default. See <https://www.ctan.org/pkg/mdframed>)
 
 It's also possible to set an admonition on a specific `div` or `codeblock` element using these attributes:
-* `latex-admonition-color`: property taken from the [X11 color collection](https://www.w3.org/TR/css3-color/#svg-color). This attribute is mandatory.
+* `latex-admonition-color`: the color name taken from the [X11 color collection](https://www.w3.org/TR/css3-color/#svg-color). This attribute is mandatory.
 * `latex-admonition-position`: the position of the admonition (`left` by default or `right`)
-* `latex-admonition-liwewidth` The line width (2 by default)
+* `latex-admonition-liwewidth` the line width (2 by default)
 * `latex-admonition-margin` the margin from the text (-4 by default. See <http://ctan.mirrors.hoobly.com/macros/latex/contrib/mdframed/mdframed.pdf>)
 * `latex-admonition-innermargin` the innermargin from the text (5 by default. See <http://ctan.mirrors.hoobly.com/macros/latex/contrib/mdframed/mdframed.pdf>)
 
